@@ -1,0 +1,66 @@
+
+[94m
+╔════════════════════════════════════════════════════════════════╗
+║          RURALAICAREAI INTEGRATION TEST REPORT                ║
+╚════════════════════════════════════════════════════════════════╝
+[0m
+
+Test Execution Time: 2026-04-21T00:18:54.939473
+Backend URL: http://localhost:5000/api
+Frontend URL: http://localhost:3001
+
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+TEST RESULTS SUMMARY
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+
+Total Tests: 8
+✓ Passed: 8
+✗ Failed: 0
+Success Rate: 100.0%
+
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+DETAILED RESULTS
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+
+[92m✓[0m Test 1: Backend Health Check
+   Message: Backend server is running and responding
+   Details: Status: {'message': 'RuralCareAI Backend API is running', 'status': 'ok', 'timestamp': '2026-04-20T18:48:41.372197', 'version': '1.0.0'}
+[92m✓[0m Test 2: Frontend Connectivity
+   Message: Frontend server is running and accessible
+   Details: URL: http://localhost:3001
+[92m✓[0m Test 3: CORS Headers
+   Message: CORS headers check
+   Details: CORS Enabled: True
+Headers: {'Server': 'Werkzeug/3.1.8 Python/3.10.0', 'Date': 'Mon, 20 Apr 2026 18:48:43 GMT', 'Content-Type': 'text/html; charset=utf-8', 'Allow': 'HEAD, OPTIONS, GET', 'Access-Control-Allow-Origin': 'http://localhost:3001', 'Vary': 'Origin', 'Content-Length': '0', 'Connection': 'close'}
+[92m✓[0m Test 4: User Registration
+   Message: User registered successfully
+   Details: User ID: 69e6750d690ab8dbaf17d47e
+[92m✓[0m Test 5: User Login
+   Message: User logged in successfully
+   Details: User: Test User
+[92m✓[0m Test 6: Language Support
+   Message: Language detection endpoint is working
+   Details: Response: {'all_probabilities': {'fi': 0.43545270887819437, 'no': 0.5645472911218056}, 'confidence': 0.5645472911218056, 'detected_lang': 'fi', 'language_name': 'fi'}
+[92m✓[0m Test 7: Hospitals Endpoint
+   Message: Hospitals endpoint is working
+   Details: Found 0 emergency hospitals
+[92m✓[0m Test 8: Chat Session Creation
+   Message: Chat session created successfully
+   Details: Session ID: 69e67516690ab8dbaf17d47f
+
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+SYSTEM STATUS
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+
+Backend Server (Port 5000):     🟢 Running
+Frontend Server (Port 3001):    🟢 Running
+MongoDB Connection:             🟢 Connected
+CORS Configuration:             🟢 Enabled
+
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+RECOMMENDATIONS
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+
+✓ All tests passed! The application is fully integrated and working.
+
+[93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
